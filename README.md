@@ -137,7 +137,7 @@ credentials survive, not a merged image, which 0xFF-pads and wipes NVS.
 
 ## Contributing
 
-Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). One topic per
+Contributions are welcome: see [CONTRIBUTING.md](https://github.com/TinkeringDao/.github/blob/main/CONTRIBUTING.md). One topic per
 PR; inbound contributions are accepted under the project's GPL-3.0 license.
 
 ## Component Support
@@ -160,4 +160,4 @@ fork that wadamesh builds against stays **MIT** on purpose, so its Wi-Fi/BLE hoo
 remain upstreamable to MeshCore.
 
 Independent, non-commercial open-source fork; hardware names identify compatible target boards only.
-Operators are responsible for local sub-GHz/2.4 GHz spectrum compliance and battery safety (see [LEGAL.md](LEGAL.md) and [SECURITY.md](SECURITY.md)).
+Operators are responsible for local sub-GHz/2.4 GHz spectrum compliance and battery safety (see [LEGAL.md](LEGAL.md) and [SECURITY.md](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md)).

@@ -178,7 +178,7 @@ USB) and the [GitHub releases](https://github.com/ALLFATHER-BV/wadamesh/releases
 ## Requested boards
 
 Open hardware requests, roughly in demand order. Ports are welcome, see
-[CONTRIBUTING.md](CONTRIBUTING.md); the M9 and Tap V2 both started as community
+[CONTRIBUTING.md](https://github.com/TinkeringDao/.github/blob/main/CONTRIBUTING.md); the M9 and Tap V2 both started as community
 PRs.
 
 - LilyGo T-Deck Pro hardware validation / T-Deck Max variants: [#62](https://github.com/ALLFATHER-BV/wadamesh/issues/62)
